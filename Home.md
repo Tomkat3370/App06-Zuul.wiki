@@ -129,10 +129,16 @@ These walkthroughs should include*
 
 
 ## Programming Issues (20 marks for 10 issues)
-[Issues that occurred during programming] (https://github.com/Tomkat3370/App06-Zuul/issues?q=is%3Aissue+is%3Aclosed)
+[Issues that occurred during programming](https://github.com/Tomkat3370/App06-Zuul/issues?q=is%3Aissue+is%3Aclosed)
 
 ## Application Evaluation (10 Marks for 5 improvements)
 1. Simplify the items
 2. Adding clues to gain items
-3. The game requirements to complex for the available time
-4. 
+3. The game requirements too complex for the available time
+4. Github synchronisation issues need to be addressed prior to starting the project when working in teams
+5. Better winning outcome
+6. Enjoyed using our imaginations to come up with a different concept
+7. Enjoyed exploring new coding as well as combining previously learnt coding to produce a usable application
+8. No more BlueJ, much prefer IntelliJ especially when coding with dyslexia/sight problems
+9. Finally completed!
+10. Working as a team, expanding and sharing ideas and knowledge with one another, resulting in a better product.
