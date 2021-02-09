@@ -68,23 +68,30 @@ Our game will consist of 12 rooms based on the classic Calossal Cave Adventure a
 | 03m | Test entry to Reading Centre | "go right" | Reading Centre description | Reading Centre description |  |
 | 03n | Test entry to Vision Centre | "go left" | Vision Centre description | Vision Centre description |  |
 | 03o | Test entry to Cerebellum | "go down" | Cerebellum description | Cerebellum description | message needed to tell user won game |
-| 04 |  | 
-| 05 |
-| 06 |
-| 07 |
-| 08 |
-| 09 |
+| 04 | Items set in rooms | enter any room and "look" | Item is found | Item is found | multiple items cannot be found in one room |
+| 04a | Items set in rooms | enter any room and "look" | Item is found | Item is found | collect method not working |
+| 05a | Collect command | "collect" | message confirming collection of 'item' | message confirming collect command executed missing item | fix collect method |
+| 05b | Exchange command | "exchange" | remove tokens from inventory and replace with key | game does not recognise command | simplify game, not enough time |
+| 06 | Item removed from room after collected | "collect" | add item to inventory and remove from room | StackOverflowError | fix remove item coding |
+| 07 | StackOverflowError fixed | "collect" | 'item' added to inventory and removed from room | item collected all messages none existent | solve missing messages and add player statistics |
+| 08 | Collect command issues | "collect" | 'item' added to inventory and removed from room | "no Item available to collect" message regardless of item availability | fix collect method!!!! |
+| 09a | Collect command adjusted | "collect" | 'item' added to inventory and removed from room | "There is nothing here!" message | moving on, or laptop goes out the window |
+|09b | Quit command | "quit" | finish the game | game finished | faaabulous darling!!!!! something works!!! |
 | 10 | Collect command Testing | "collect 'item'"| Item added to inventory, message to confirm | Exception in thread...| fix rucksack|
 | 11 | Remove Item method and Collect Command work together | "collect 'item'" / "look" | nothing found on second look after item collected | nothing found on second look after item collected | |
-| 12 | Test Inventory command | "inventory" | message "Your rucksack contains: 'items'" | "Your rucksack contains[] "| fix coding issues |
-| 13 |
-| 14 |
-| 15 |
-| 16 |
-| 17 |
-| 18 |
-| 19 |
-| 20 | 
+| 12a | Test Inventory command | "inventory" | message "Your rucksack contains: 'items'" | "Your rucksack contains[] "| fix coding issues |
+| 12b | Test Player Statistics updating | any command | players energy to decrease and score to increase | players energy to decrease and score to increase |  |
+| 13 | Test drop item and inventory | | evidence of drop item and inventory functioning | testing failed to print | will double-check files are valid in the future |
+| 14a | Player statistics appear upon Run | Run | Player Statistics appear after welcome message | Player Statistics appear after welcome message | |
+| 14b | Inventory prints | "inventory" | message "You are carrying: 'item'" | message "You are carrying: 'item'" | coding moved from rucksack to player, rucksack class deleted |
+| 15a | Items affect players statistics | "collect 'item'" | player statics change dependent on the item | player statics change dependent on the item | need a separate method to make this clear to users |
+| 15b | Game Over due to lack of energy |  | game ends when player runs out of energy | "Game Over!!" message appears, can continue playing despite negative energy | need to alter game, play method |
+| 16 | evidence of inventory printing | "inventory" | You are carrying: 'items' |  You are carrying: 'items' | doesn't remove item after "use" command |
+| 17 | Use command | "use" | player statistics change accordingly and item removed from inventory | player statistics change accordingly and item removed from inventory | |
+| 18a | can lose game | play the game | game ends when player runs out of energy | game ends when player runs out of energy | final score also printed |
+| 18b | Help command | "help" | print current position, goal, exits and player statistics | print current position, goal, exits and player statistics  | errors and repetition in print need to be altered/fixed |
+| 19 | help print errors | "help" | print current position, goal, exits and player statistics | jargon printed alongside exits | remove second print of available exits |
+| 20 | Help problems resolved | "help" | print current position, goal, exits and player statistics |print current position, goal, exits and player statistics |  |
 
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
@@ -101,27 +108,28 @@ These walkthroughs should include*
 [Test 1.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%201.pdf)
 [Test 2.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%202.pdf)
 [Test 3.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%203%20-%20Room%20exsistence%20and%20Exit%20functionality.pdf)
-[Test 4.]
-[Test 5.]
-[Test 6.]
-[Test 7.]
-[Test 8.]
-[Test 9.]
+[Test 4.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%204%20-%20Items%20in%20rooms.pdf)
+[Test 4a.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%204a%20-%20Items%20in%20rooms.pdf)
+[Test 5.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%205.pdf)
+[Test 6.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%206%20-%20Major%20Error%20Occured.pdf)
+[Test 7.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%207%20-%20collect%20item%20not%20functioning.pdf)
+[Test 8.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%208%20-%20collect%20item%20still%20not%20working.pdf)
+[Test 9.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%209%20-%20collect%20items%20better%20but%20not%20collecting.pdf)
 [Test 10.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%2010%20-%3D%20new%20errors%20on%20collect%20item.pdf)
 [Test 11.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%2011%20-%20collect%20item%20working.pdf)
-[Test 12.]
-[Test 13.]
-[Test 14.]
-[Test 15.]
-[Test 16.]
-[Test 17.]
-[Test 18.]
-[Test 19.]
-[Test 20.]
+[Test 12.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%2012%20-%20collect%20fully%20functional.pdf)
+[Test 13.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%2013%20-%20drop%20and%20inventory-rucksack%20need%20work.pdf)
+[Test 14.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%2014%20collect%20and%20inventory%20working.pdf)
+[Test 15.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%2015%20game%20over%20does%20not%20end%20game.pdf)
+[Test 16.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%2016%20-%20use%20not%20removing%20item%20from%20inventory.pdf)
+[Test 17.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%2017%20-%20use%20now%20removing%20item%20from%20inventory.pdf)
+[Test 18.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%2018%20-%20%20can%20lose%20the%20game.pdf)
+[Test 19.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%2019%20-%20help%20not%20printing%20brain%20area%20name.pdf)
+[Test 20.] (https://github.com/Tomkat3370/App06-Zuul/blob/main/Testing/Test%2020%20-%20issues%20with%20help%20solved.pdf)
 
 
 ## Programming Issues (20 marks for 10 issues)
-*Each member of the team must have posted at least 3 issues and a total of 10 issues*
+[Issues that occurred during programming] (https://github.com/Tomkat3370/App06-Zuul/issues?q=is%3Aissue+is%3Aclosed)
 
 ## Application Evaluation (10 Marks for 5 improvements)
 1. Simplify the items
