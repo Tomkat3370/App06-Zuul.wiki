@@ -1,3 +1,4 @@
+[Kate Gordon Dyslexia Sticker](https://github.com/Tomkat3370/App06-Zuul/blob/main/estickers%20Dyslexia.dyspraxia.docx)
 # App06: Zuul Game Console Application
 *[Started by creating a GitHub repository by Using This IntelliJ Ultimate IDEA Template](https://github.com/BNU-CO452/IJ-App06-Zuul2)*
 
